@@ -84,6 +84,9 @@ subtitle: The Elections Bylaw
 1. In the event that the Speaker declares they are unable or unwilling to execute the role of interim CRO faithfully, the role of interim CRO shall be passed to a Director of the Board elected in a special election, which is to be held immediately after the Speaker is declared unable or unwilling.
    1. Holding another position within the Society does not preclude any Member from holding the position of interim CRO, regardless of Section 1.0.3.
    1. By accepting the role of interim CRO, a Member forfeits the ability to be a candidate for any official elected position of the Society until their term as interim CRO ends.
+1. The CRO shall inform Project Director candidates of the hiring and interviewing process rules and stages.
+   1. Incumbent Overseeing Officers shall be responsible for communication with Project Director Candidates and scheduling interviews.
+   1. The CRO shall be included on all communications between candidates and hiring committees.
 
 ## Election Period for the CRO
 1. The CRO shall be elected according to the process outlined in Section 5.1, and shall serve a term that concludes at the end of the Winter Ratification Meeting.
