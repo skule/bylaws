@@ -100,7 +100,7 @@ subtitle: The Directors, Associated Entities, and Neutral Officers Bylaw
    1. Collection of the Society's publications, including the F!rosh Handbook, Skule Planner, Skulebook, and all editions of The Cannon and Toike Oike from that year;
    1. Document that year's major events including but not limited to Godiva Week and F!rosh Week;
    1. Educating students about Skule history by organising events and displays.
-1. The Archivist shall be overseen by the President.
+1. The Archivist shall be overseen by the Vice-President Communications.
 
 ## Webmaster
 1. There shall be a Webmaster, who shall be responsible for maintaining and regularly updating the Engineering Society's Websites, including the Society Web Page, the Courses Database, and the Skule Digest. The Webmaster shall be responsible for assisting clubs with hosting websites on the Society's servers.
@@ -228,9 +228,10 @@ Organizing the conference delegation selection process to select delegates to at
 1. There shall be two (2) Skule™ Patrol Directors responsible for:
    1. Recruiting, managing, coordinating, and training as applicable of Skule™ Patrol volunteers and Head Patrollers.
    1. Supplying and maintaining first aid supplies owned by the Engineering Society and its Directorships.
-   1. Offering first aid supplies to Affiliated Entities and Engineering Society Affiliated Clubs.
-   1. Offering First Aid courses to members of the Skule™ community at minimum once per semester of the Academic Year, including maintaining at least one (1) active Red Cross Standard First Aid Instructors certification for that purpose.
+   1. Offering first aid supplies and/or event medical assistance to Affiliated Entities and Engineering Society Affiliated Clubs.
+   1. Offering First Aid courses to members of the Skule™ community at minimum once per semester of the Academic Year, either through a partnership with an external organization, or maintaining one (1) active Red Cross Intermediate First Aid Instructors certification.
 1. The Skule™ Patrol Directors shall attend a form of or equivalent of Equity Training and Sexual Violence Prevention and Response Training before the August month of their term, provided by the University of Toronto and their resources or an external organization deemed reliable at a meeting of the Board of Directors.
+1. Skule Patrol Directors must maintain a valid Standard or Intermediate First Aid or Higher Certification in Canada within 1 month of being hired or the first event they are requested at, whatever is earlier, with no interruptions.
 1. The Skule™ Patrol Directors shall be overseen by the Vice-President Student Life.
 
 ## Iron Pin Director
