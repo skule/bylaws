@@ -1,5 +1,5 @@
 ---
-revdate: June 27, 2025 by the Executive Committee
+revdate: November 30, 2026
 title: Policy Number "2015-06-21"
 pdf: policies/Policy on Affiliated Clubs
 subtitle: Policy on Affiliated Clubs
