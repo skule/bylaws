@@ -49,7 +49,7 @@ subtitle: Policy on Affiliated Clubs
 
 ## Engineering Club Trial Status Standards to be Met
 1. The club must be unique from all other pre-existing Engineering Society affiliated clubs.
-   1. The name, mandate, scope, and focus shall not overlap significantly with that of other clubs, as determined by the Affiliations Committee.
+   1. The name, mandate, scope, and focus shall not overlap significantly with those of other clubs currently affiliated or in lapsed affiliation with EngSoc (2 years, contingent on continued club activity), as determined by the Affiliations Committee.
    1. The name of the club must reflect their purpose and not make reference to any Engineering Society Officers, Project Directorships, Affiliated Clubs, or Associated Entities.
    1. It is the responsibility of the club applying to ensure that there are no similar clubs already affiliated.
    1. If similar clubs are applying for Trial Status at the same time, they will be given the following options: prove differentiation by revising their application, merge together, or leave their application as is and compete for Trial Status affiliation.
@@ -57,6 +57,7 @@ subtitle: Policy on Affiliated Clubs
    1. If clubs are not granted Full Status within the balance of their affiliation year, they shall re-apply for Trial Status.
    1. The summer term does not contribute to the Trial status period.
 1. Once granted Trial Status, clubs will be eligible for all the benefits of Full Status clubs, with restrictions on their allocated budget as per the Engineering Society [Policy on Finances](finance-policy.md).
+1. Approval of Trial Status applications shall be ratified by the Board of Directors.
 
 ## Engineering Club Trial Status Application
 1. A club representative shall complete and submit the following to the Affiliations Committee to apply for trial status:
@@ -89,6 +90,12 @@ subtitle: Policy on Affiliated Clubs
       1. The club shall demonstrate that at least ten (10) undergraduate engineering students that function as active members of the club.
       1. An active member must have provided their name, UofT email address, program, and graduating year during the previous Affiliation Year prior to the application.
       1. Each active member may be contacted to verify they are active members of the club.
+1. After operating for more than two years within an existing full status affiliated club, a sub team/division have diverged sufficiently from the mandate, scope, and focus of the group they were originally part of may apply directly to full status affiliation.
+      1. To apply for full status these organizations must present the same documentation as required in 0.6.1a-f.
+      1. The sub team/division must demonstrate a history of handling its own finances through the presentation of at least 1 year of financial documentation which satisfies the standards of reporting required by the Audit Committee as outlined in the [Policy on Finances](finance-policy.md).
+      1. The sub team/division must provide a signed memorandum of understanding with the club it is ceasing its association with outlining the boundaries of their respective mandates. Signed by the executive officers of the existing club and the prospective new club.
+      1. The club affiliation committee reserves the right to recommend that a club splitting off from a full status club passes to trial status affiliation even should the standards above be met.
+      1. The club affiliation committee reserves the right to require as a condition of full status renewal that a club split off a part of itself in this manner.
 1. Approval of Full Status applications shall be ratified by the Board of Directors.
 1. Full Status will expire at the end of the Affiliation Year and must be renewed.
 
@@ -113,13 +120,12 @@ subtitle: Policy on Affiliated Clubs
       1. The club shall demonstrate that at least ten (10) undergraduate engineering students that function as active members of the club.
       1. An active member must have provided their name, UofT email address, program, and graduating year during the current affiliation year.
       1. Each active member may be contacted to verify they are indeed active members of the club.
+1. Approval of Full Status renewals shall be ratified by the Board of Directors.
 
 ## Process of Loss of Engineering Club Status
 1. Full Status Affiliation can only be removed prematurely by a two-thirds majority vote at a meeting of the Board of Directors. Trial Status Affiliation may be removed by the Vice-President Student Life at the next Club Affiliation Committee meeting.
    1. Once de-affiliated, a club may not re-apply for affiliation until one (1) year after de-affiliation.
    1. Re-affiliation, if granted, will be at Trial Status.
-1. The Vice President Student Life will maintain a record of all violations committed by Affiliated Clubs in the history of their affiliation.
-   1. All violations are either in an ‘active’ or ‘inactive’ state. All violations added to the club’s record shall be in an ‘active’ state. Any violation older than 9 years shall be rendered ‘inactive’.
 1. If the Ombudsperson determines that any affiliated club in either trial status or full status violates the standards set forth in the policy Section 1 (Standards for Affiliation), the following process shall be followed:
    1. The Affiliation Committee will alert the club of the details of the violation, demand that the club rectify the situation in a proper and timely manner and take steps to prevent recurrence, in a manner that may be specified by the Affiliation Committee, and note the violation in their record of affiliation violations.
       1. For cases of misuse of funds (as defined in the Standards for Affiliation), the Affiliation Committee shall, at a minimum, demand that the specific executives responsible for the misuse step down or be removed, and the club will lose access to all Engineering Society and Skule Endowment Fund funding until the Committee's demands are met.
