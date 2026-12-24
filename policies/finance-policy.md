@@ -1,5 +1,5 @@
 ---
-revdate:  Nov 30, 2026
+revdate:  November 30, 2026
 title: Policy Number "2006-01-02"
 pdf: policies/Finance Policy
 subtitle: Policy on Finances
